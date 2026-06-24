@@ -17,7 +17,7 @@ The primary goal of this project was to improve my frontend development and UI r
 ## ✨ Features
 
 * 🎥 Netflix-inspired landing page
-* 🎨 Modern and clean user interface
+* 🎨 Clean user interface
 * 📺 Embedded images and videos
 * 📝 FAQ section
 * 🔥 Hero section with call-to-action
